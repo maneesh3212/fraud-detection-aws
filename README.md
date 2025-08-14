@@ -12,3 +12,6 @@ python scripts/eda_fraud.py
 python scripts/train_ml.py
 python scripts/evaluate.py
 
+Download the dataset from Kaggle: [Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+Place the `creditcard.csv` file into the `data/` folder before running scripts.
+
