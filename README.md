@@ -1,12 +1,4 @@
-# Fraud Detection with AWS
-
-## Dataset
-Credit Card Fraud Detection dataset from Kaggle.
-
-## How to run
-
-```bash
-pip install -r requirements.txt
+This project implements an end-to-end, cloud-based ETL pipeline for detecting fraudulent credit card transactions. Raw transaction data is ingested and stored in Amazon S3, transformed with AWS Glue, and queried using Athena for downstream analysis. A trained fraud detection model is deployed to evaluate transactions, while Lambda automates pipeline execution. This setup demonstrates how to build a scalable, production-ready fraud detection system entirely in AWS.-r requirements.txt
 export ML_BUCKET=<your-ml-bucket-name>
 python scripts/eda_fraud.py
 python scripts/train_ml.py
